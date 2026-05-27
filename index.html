@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Cartão Digital - Wlisses Batista dos Santos</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #1a1a1a;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  }
+
+  .card {
+    width: 1080px;
+    height: 1920px;
+    position: relative;
+    background: url('backgound.jpg') center/cover no-repeat;
+    overflow: hidden;
+  }
+
+  /* Name and Title */
+  .name-title {
+    position: absolute;
+    top: 22%; /* adjust to match background */
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 90%;
+  }
+
+  .name {
+    font-size: 58px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+  }
+
+  .title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #8DC63F;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    margin-top: 18px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  }
+
+  /* Buttons container */
+  .buttons {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 700px;
+    padding: 24px 40px;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    line-height: 1.4;
+  }
+
+  .btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+  }
+
+  .btn:active {
+    transform: scale(0.98);
+  }
+
+  /* QR Code section */
+  .qr-section {
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .qr-container {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+
+  .qr-container img {
+    width: 300px;
+    height: 300px;
+    display: block;
+  }
+
+  .qr-subtitle {
+    margin-top: 20px;
+    font-size: 28px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+    font-weight: 500;
+  }
+
+  /* Responsive scaling */
+  @media (max-width: 1080px) {
+    .card {
+      width: 100vw;
+      height: calc(100vw * 1920 / 1080);
+      max-width: 1080px;
+      max-height: 1920px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .name { font-size: 40px; }
+    .title { font-size: 24px; letter-spacing: 5px; }
+    .btn { font-size: 24px; padding: 20px 30px; }
+    .qr-container img { width: 200px; height: 200px; }
+    .qr-subtitle { font-size: 20px; letter-spacing: 4px; }
+    .buttons { width: 90%; gap: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <!-- Name and Title -->
+  <div class="name-title">
+    <div class="name">Wlisses Batista dos Santos</div>
+    <div class="title">Diretor Técnico</div>
+  </div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <a href="https://wa.me/5584998591043" class="btn" target="_blank">💬 Falar no WhatsApp (84) 99859-1043</a>
+    <a href="https://wa.me/5584999456496" class="btn" target="_blank">💬 Falar no WhatsApp (84) 99945-6496</a>
+    <a href="mailto:wlissesbatista@wedenergia.com.br" class="btn">✉️ Enviar E-mail</a>
+    <a href="https://maps.google.com/?q=Duna+Barcane+Mall+Av+Eng+Roberto+Freire+4702+Loja+14a+Ponta+Negra+RN" class="btn" target="_blank">📍 Como Chegar (Endereço)</a>
+  </div>
+
+  <!-- QR Code -->
+  <div class="qr-section">
+    <div class="qr-container">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fdrive.google.com%2Fuc%3Fexport%3Ddownload%26id%3D11CfSkn6xCyRfOKvwkPF-V1BSRq0lH1pt" alt="QR Code para salvar contato">
+    </div>
+    <div class="qr-subtitle">Escaneie para salvar meu contato</div>
+  </div>
+</div>
+</body>
+</html>
